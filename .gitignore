@@ -129,3 +129,15 @@ Module.symvers
 Mkfile.old
 Makefile.old
 dkms.conf
+
+# Папки сборки Gradle
+build/
+.gradle/
+
+# Папки IDEA (настройки IDE, которые лучше не коммитить)
+.idea/
+*.iml
+
+# Системные файлы
+.DS_Store
+Thumbs.db
